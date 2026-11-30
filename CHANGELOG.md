@@ -1,5 +1,18 @@
 # Changes
 
+## 0.3.0
+
+AuxTray in Arabic.
+
+- Arabic, with the whole layout running from the right. AuxTray opens in the first of your Mac's languages that it
+  has, so on a Mac set to Arabic it opens in Arabic.
+- **Language**, in the menu behind the ⋯ button, sets a language for AuxTray alone: Match System, العربية or
+  English.
+- In Arabic, numbers follow your Mac's number setting (٢٣٫٥ or 23.5), and the set temperature is marked °م.
+- A unit's name is shown without a leading «مكيف », the way it already was without a leading "AC ".
+- The report from Report a Problem… stays in English in both languages.
+- English reads and looks as it did.
+
 ## 0.2.0
 
 The first public version.

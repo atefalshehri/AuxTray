@@ -19,7 +19,7 @@ downloaded from this repository's [releases](https://github.com/atefalshehri/Aux
 the SHA-256 of its disk image. To check a download against it:
 
 ```bash
-shasum -a 256 ~/Downloads/AuxTray-0.2.0.dmg
+shasum -a 256 ~/Downloads/AuxTray-0.3.0.dmg
 ```
 
 ## What is not in AuxTray's hands

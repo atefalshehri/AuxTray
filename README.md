@@ -5,8 +5,9 @@ A menu-bar app for macOS that controls HAAM air conditioners, and other AUX-made
 mode, the fan, the louvers.
 
 <p>
-  <img src="img/cooling-dark.png" width="270" alt="AuxTray's popover: a unit cooling, set to 23 degrees, with the room at 25.1">
-  <img src="img/heating-light.png" width="270" alt="The same popover in light mode, with a unit heating">
+  <img src="img/cooling-dark.png" width="250" alt="AuxTray's popover: a unit cooling, set to 23 degrees, with the room at 25.1">
+  <img src="img/cooling-dark-ar.png" width="250" alt="The same popover in Arabic, laid out from the right">
+  <img src="img/heating-light.png" width="250" alt="The same popover in light mode, with a unit heating">
 </p>
 
 **[Download the latest version](https://github.com/atefalshehri/AuxTray/releases/latest)**. It is free. It needs
@@ -27,6 +28,7 @@ This page holds the app to download and the place to report a problem. The app's
 - Switches sleep, eco, the unit's display, health, self-clean, mildew-proof and child lock, on the units that have
   them.
 - Puts the room temperature, the set temperature, or both in the menu bar.
+- Speaks English and Arabic. In Arabic the whole layout runs from the right.
 - Stays quiet when it is closed. See [What it sends, and when](#what-it-sends-and-when).
 
 ## Will it work with my air conditioner?
@@ -43,11 +45,11 @@ AUX heat pumps on the same account are listed, but AuxTray does not control them
 
 ## Install
 
-1. Download `AuxTray-0.2.0.dmg` from the [latest release](https://github.com/atefalshehri/AuxTray/releases/latest).
+1. Download `AuxTray-0.3.0.dmg` from the [latest release](https://github.com/atefalshehri/AuxTray/releases/latest).
 2. Open it, and drag **AuxTray** onto **Applications**.
 3. Open AuxTray from your Applications folder.
 
-<img src="img/disk-image.jpg" width="440" alt="The disk image's window: AuxTray, an arrow to the Applications folder, and Read Me First under them">
+<img src="img/disk-image.png" width="440" alt="The disk image's window: AuxTray, an arrow to the Applications folder, and Read Me First under them">
 
 ### The first time, macOS will stop it
 
@@ -128,7 +130,8 @@ unless you turn it on.
 ## Known limits
 
 - Degrees Celsius only.
-- English only. Arabic is planned.
+- English and Arabic only. AuxTray opens in the first of your Mac's languages that it has. **Language**, in the
+  menu behind the ⋯ button, sets one for AuxTray alone.
 - Used with one region ("Other regions") and with e-mail sign-in. The other regions and phone-number sign-in are
   there but untried.
 - Used on macOS 27, on an Apple-silicon Mac. It is built to run on macOS 14 and later, and it is built, tested and
