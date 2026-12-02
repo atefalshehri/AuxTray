@@ -1,5 +1,17 @@
 # Changes
 
+## 0.3.1
+
+The first-open steps in Arabic. The app inside is the same as in 0.3.0: if AuxTray already runs on your Mac, you do
+not need this one.
+
+- **اقرأني أولًا**, an Arabic Read Me First, is in the disk image beside the English one. It calls the buttons what a
+  Mac set to Arabic calls them.
+- The disk image's window says its three lines in Arabic as well.
+- This page has the install steps in Arabic.
+- The Arabic button names are macOS's own, read from its files. Nobody has yet followed these steps on a Mac set
+  to Arabic: if your screen says something else, please report it.
+
 ## 0.3.0
 
 AuxTray in Arabic.

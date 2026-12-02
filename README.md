@@ -13,6 +13,8 @@ mode, the fan, the louvers.
 **[Download the latest version](https://github.com/atefalshehri/AuxTray/releases/latest)**. It is free. It needs
 macOS 14 or later and runs on Apple-silicon and Intel Macs.
 
+بالعربية: [التثبيت والفتح أول مرة](#التثبيت-بالعربية)
+
 AuxTray is a hobby project, made by one owner for the units in one home and shared in case it is useful in yours.
 It comes with no promises. It is not made by, endorsed by or affiliated with HAAM, AUX or BroadLink. Their names
 appear here only to say what it works with.
@@ -45,11 +47,11 @@ AUX heat pumps on the same account are listed, but AuxTray does not control them
 
 ## Install
 
-1. Download `AuxTray-0.3.0.dmg` from the [latest release](https://github.com/atefalshehri/AuxTray/releases/latest).
+1. Download `AuxTray-0.3.1.dmg` from the [latest release](https://github.com/atefalshehri/AuxTray/releases/latest).
 2. Open it, and drag **AuxTray** onto **Applications**.
 3. Open AuxTray from your Applications folder.
 
-<img src="img/disk-image.png" width="440" alt="The disk image's window: AuxTray, an arrow to the Applications folder, and Read Me First under them">
+<img src="img/disk-image.png" width="440" alt="The disk image's window: AuxTray, an arrow to the Applications folder, and under them Read Me First in English and in Arabic">
 
 ### The first time, macOS will stop it
 
@@ -90,6 +92,51 @@ AuxTray has no Dock icon. Look for the air-conditioner icon in the menu bar, at 
 
 Quit AuxTray (the menu behind the ⋯ button, then **Quit AuxTray**), download the new version, and drag it onto
 Applications again, replacing the old one. macOS asks you to allow the new copy the same way.
+
+## التثبيت بالعربية
+
+1. نزّل `AuxTray-0.3.1.dmg` من [أحدث إصدار](https://github.com/atefalshehri/AuxTray/releases/latest).
+2. افتحه، واسحب **AuxTray** إلى **Applications**، وهو مجلد «التطبيقات».
+3. افتح AuxTray من مجلد «التطبيقات».
+
+### في المرة الأولى لن يفتحه macOS
+
+يعرض macOS هذا التحذير:
+
+> **لم يُفتح "AuxTray"**
+>
+> تعذر على Apple التحقق من خلو "AuxTray" من البرامج الضارة التي قد تضر بـ Mac أو تشكِّل خطورة على خصوصيتك.
+
+والزران هما «نقل إلى سلة المهملات» و«تم».
+
+وهذا متوقع: فتطبيق AuxTray غير مسجَّل في برنامج المطورين المدفوع لدى Apple، فلا يستطيع macOS أن يتحقق ممن صنعه. عليك أن تسمح به مرة واحدة. هناك طريقتان، وتكفي إحداهما.
+
+**من إعدادات النظام**
+
+1. في التحذير، انقر على **«تم»** (وفي macOS 14: **«إلغاء»**). لا تنقر على «نقل إلى سلة المهملات»، مع أنه قد يكون الزر المميَّز.
+2. افتح **«إعدادات النظام»** وانتقل إلى **«الخصوصية والأمن»**.
+3. مرِّر لأسفل حتى السطر الذي يذكر AuxTray، ثم انقر على **«فتح على أية حال»**.
+4. أكِّد بكلمة السر أو ببصمة الإصبع.
+
+**بأمر واحد**
+
+افتح **«الوحدة الطرفية»** (Terminal)، وتجدها في «التطبيقات» داخل مجلد «الأدوات المساعدة»، ثم الصق هذا السطر واضغط على مفتاح Return. بعدها افتح AuxTray.
+
+```bash
+xattr -dr com.apple.quarantine /Applications/AuxTray.app
+```
+
+هذا السطر يزيل علامة «تم تنزيله من الإنترنت» عن AuxTray وحده، ولا يمسّ شيئًا غيره.
+
+السماح لتطبيق بهذه الطريقة يجعل macOS يتجاوز فحصه لذلك التطبيق. فلا تفعل ذلك إلا لنسخة من AuxTray نزّلتها من هذه الصفحة. والخطوات نفسها في **«اقرأني أولًا»** داخل صورة القرص.
+
+### أين تجده
+
+لا يظهر AuxTray في شريط الأيقونات. ابحث عن أيقونة المكيف في شريط القوائم، أعلى الشاشة.
+
+### التحديث
+
+أنهِ AuxTray (من القائمة خلف زر ⋯، ثم **«إنهاء AuxTray»**)، ونزّل الإصدار الجديد، واسحبه إلى Applications من جديد ليحل محل القديم. سيطلب macOS السماح بالنسخة الجديدة بالطريقة نفسها.
 
 ## Signing in
 
